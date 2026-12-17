@@ -12,6 +12,7 @@ skills and hooks that are shared across my Claude config profiles
 |-----------|------|-------|
 | `claude-config-profiles` | skill | How my multi-profile Claude config is structured |
 | `spec-writer` | skill | Turn a feature idea into a full specification |
+| `pr-review` | skill | Second review of a GitHub PR, including my pending comments; never posts without asking |
 | `tmux-notify` | hook | Flags the tmux window on `Notification` / `Stop` |
 
 ## Install
